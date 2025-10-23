@@ -1,21 +1,111 @@
+/* Base styles */
 body {
   margin: 0;
+  padding: 0;
+  font-family: 'Orbitron', sans-serif;
   background: #0a0a0a;
   color: #00ffe0;
-  font-family: 'Poppins', sans-serif;
   display: flex;
-  flex-direction: column;
   justify-content: center;
   align-items: center;
-  height: 100vh;
-  overflow: hidden;
+  min-height: 100vh;
+  overflow-x: hidden;
 }
-h1 {
+
+#container {
+  text-align: center;
+  animation: glowPulse 2.5s infinite alternate;
+}
+
+/* Header */
+header h1 {
   font-size: 3em;
-  text-shadow: 0 0 20px #00ffe0, 0 0 40px #00ffe0;
-  animation: glow 2s infinite alternate;
+  color: #00ffe0;
+  text-shadow: 0 0 10px #00ffe0, 0 0 20px #00ffe0, 0 0 30px #00ffe0, 0 0 40px #00ffe0;
+  margin-bottom: 0;
 }
-@keyframes glow {
-  from { text-shadow: 0 0 10px #00ffe0; }
-  to { text-shadow: 0 0 30px #00ffe0, 0 0 50px #00ffe0; }
+
+header p {
+  font-size: 1.2em;
+  color: #00d8c0;
+  text-shadow: 0 0 5px #00d8c0, 0 0 10px #00d8c0;
+}
+
+/* Main Sections */
+main {
+  margin-top: 50px;
+}
+
+section {
+  margin: 40px 0;
+}
+
+#features {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.feature {
+  background: rgba(0, 255, 224, 0.05);
+  border: 1px solid #00ffe0;
+  padding: 20px;
+  border-radius: 15px;
+  width: 250px;
+  transition: transform 0.5s, box-shadow 0.5s;
+}
+
+.feature:hover {
+  transform: translateY(-10px) rotateY(10deg);
+  box-shadow: 0 0 30px #00ffe0, 0 0 60px #00ffe0;
+}
+
+#cta button {
+  font-size: 1.5em;
+  padding: 15px 30px;
+  background: #00ffe0;
+  color: #000;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 0 10px #00ffe0, 0 0 20px #00ffe0, 0 0 30px #00ffe0;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#cta button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #00ffe0, 0 0 40px #00ffe0, 0 0 60px #00ffe0;
+}
+
+/* Footer */
+footer {
+  margin-top: 50px;
+  font-size: 0.9em;
+  color: #00d8c0;
+  text-shadow: 0 0 5px #00d8c0;
+}
+
+/* Animations */
+@keyframes glowPulse {
+  0% { text-shadow: 0 0 10px #00ffe0; }
+  50% { text-shadow: 0 0 30px #00ffe0, 0 0 60px #00ffe0; }
+  100% { text-shadow: 0 0 10px #00ffe0; }
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+  #features {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  header h1 {
+    font-size: 2em;
+  }
+
+  #cta button {
+    font-size: 1.2em;
+    padding: 12px 24px;
+  }
 }
