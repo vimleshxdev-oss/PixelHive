@@ -88,9 +88,9 @@ footer {
 
 /* Animations */
 @keyframes glowPulse {
-  0% { text-shadow: 0 0 10px #00ffe0; }
-  50% { text-shadow: 0 0 30px #00ffe0, 0 0 60px #00ffe0; }
-  100% { text-shadow: 0 0 10px #00ffe0; }
+  0% { text-shadow: 0 0 5px #00ffe0; }
+  50% { text-shadow: 0 0 10px #00ffe0, 0 0 20px #00ffe0; }
+  100% { text-shadow: 0 0 5px #00ffe0; }
 }
 
 /* Responsive */

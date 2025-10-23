@@ -11,14 +11,14 @@ function ctaClick() {
 // Neon floating effect for features
 const features = document.querySelectorAll('.feature');
 
-features.forEach((feature, index) => {
+/*features.forEach((feature, index) => {
   feature.style.transform = `rotateY(${index * 10}deg)`;
   let angle = 0;
   setInterval(() => {
     angle += 1;
     feature.style.transform = `rotateY(${angle}deg) translateY(${Math.sin(angle/10)*10}px)`;
   }, 50);
-});
+});*/
 
 // Placeholder for future ad integration
 function loadAds() {
